@@ -1,21 +1,26 @@
-
 <div align="center">
 
-# SANTHOSH JEEVARATHINAM
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Santhosh+Jeevarathinam;Aspiring+MERN+Full-Stack+Developer;Java+%7C+JavaScript+%7C+Python;Building+Projects+%7C+Learning+Every+Day" />
 
-### Aspiring MERN Full-Stack Developer
+### `BUILD • LEARN • INNOVATE`
 
-**Building • Learning • Innovating**
-
-[![GitHub](https://img.shields.io/badge/GitHub-santhosh--jeeva-181717?style=flat-square&logo=github)](https://github.com/santhosh-jeeva)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/santhosh-jeevarathinam-174148329/)
-[![Profile Views](https://komarev.com/ghpvc/?username=santhosh-jeeva&label=Profile%20Views&color=00C896&style=flat-square)](https://github.com/santhosh-jeeva)
+<img src="https://komarev.com/ghpvc/?username=santhosh-jeeva&label=PROFILE+VIEWS&color=00C896&style=flat-square" />
 
 </div>
 
 ---
 
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=500&lines=01+%2F+ABOUT+ME;Passionate+about+technology;Turning+ideas+into+applications" />
+
+</div>
+
 ## 👨‍💻 About Me
+
+<table>
+<tr>
+<td width="65%" valign="top">
 
 I'm a **B.Tech Information Technology student** at **St. Joseph's Institute of Technology, Chennai**, passionate about software development and emerging technologies.
 
@@ -32,7 +37,22 @@ I enjoy building practical applications, solving programming problems, and explo
 
 > ⚡ Every error is another opportunity to learn something new!
 
+</td>
+<td width="35%" align="center" valign="middle">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" alt="Developer coding animation" />
+
+</td>
+</tr>
+</table>
+
 ---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=00C896&center=true&vCenter=true&width=500&lines=02+%2F+TECHNICAL+SKILLS;My+Development+Toolkit;Technologies+I+Work+With" />
+
+</div>
 
 ## 🛠️ Technical Skills
 
@@ -40,26 +60,26 @@ I enjoy building practical applications, solving programming problems, and explo
 <tr>
 <td width="50%" valign="top">
 
-### Programming Languages
+### 💻 Programming Languages
 
 <img src="https://skillicons.dev/icons?i=java,javascript,c" />
 
-### Frontend Development
+### 🌐 Frontend Development
 
 <img src="https://skillicons.dev/icons?i=html,css,react" />
 
-### Backend Development
+### ⚙️ Backend Development
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
 
 </td>
 <td width="50%" valign="top">
 
-### Databases
+### 🗄️ Databases
 
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase" />
 
-### AI & Machine Learning
+### 🤖 AI & Machine Learning
 
 <img src="https://skillicons.dev/icons?i=python,opencv" />
 
@@ -67,7 +87,7 @@ I enjoy building practical applications, solving programming problems, and explo
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
 
-### Tools & Platforms
+### 🔧 Tools & Platforms
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,linux,aws" />
 
@@ -76,6 +96,12 @@ I enjoy building practical applications, solving programming problems, and explo
 </table>
 
 ---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=500&lines=03+%2F+FEATURED+PROJECTS;Ideas+into+working+solutions;Learning+through+building" />
+
+</div>
 
 ## 🚀 Featured Projects
 
@@ -119,17 +145,21 @@ A student eligibility and placement preparation management platform designed to 
 </tr>
 </table>
 
-### 🌐 More Projects
-
-Explore my repositories to see my learning journey and development projects.
-
 <div align="center">
 
-[![Explore Repositories](https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github)](https://github.com/santhosh-jeeva?tab=repositories)
+<a href="https://github.com/santhosh-jeeva?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00C896?style=for-the-badge&logo=github&logoColor=black" />
+</a>
 
 </div>
 
 ---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=04+%2F+GITHUB+ANALYTICS;Consistency+is+the+key;Every+commit+counts" />
+
+</div>
 
 ## 📊 GitHub Statistics
 
@@ -139,13 +169,23 @@ Explore my repositories to see my learning journey and development projects.
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh-jeeva&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=santhosh-jeeva&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=santhosh-jeeva&theme=tokyo-night&hide_border=true" width="95%" />
 
 </div>
 
 ---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=500&lines=05+%2F+ACHIEVEMENTS;Learning+and+growing;Milestones+along+the+journey" />
+
+</div>
 
 ## 🏆 Achievements & Certifications
 
@@ -159,35 +199,65 @@ Explore my repositories to see my learning journey and development projects.
 
 ---
 
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=00C896&center=true&vCenter=true&width=500&lines=06+%2F+CODING+PROFILES;Practice+%7C+Improve+%7C+Repeat;Problem+solving+every+day" />
+
+</div>
+
 ## 💡 Coding Profiles
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
 
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/)
+<a href="https://www.hackerrank.com/">
+<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
 
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-298D35?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/)
+<a href="https://www.geeksforgeeks.org/">
+<img src="https://img.shields.io/badge/GeeksforGeeks-298D35?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
-
 <div align="center">
 
-Let's connect, collaborate and build something meaningful!
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=07+%2F+LET'S+CONNECT;Thanks+for+visiting+my+profile!;Let's+learn+and+build+together!" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/santhosh-jeeva)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/santhosh-jeevarathinam-174148329/)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:meetjsanthosh@gmail.com)
+<a href="https://github.com/santhosh-jeeva">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/santhosh-jeevarathinam-174148329/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:meetjsanthosh@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
 
 ### 💭 Developer Mindset
 
-*"Consistency beats perfection. Keep learning, keep building!"*
+**"Consistency beats perfection. Keep learning, keep building!"**
 
-**Thanks for visiting my profile! 🚀**
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=500&lines=Stay+curious.;Keep+experimenting.;Never+stop+building.+%F0%9F%9A%80" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🐍 My Contribution Journey
+
+<img src="https://raw.githubusercontent.com/santhosh-jeeva/santhosh-jeeva/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
 
 </div>
 ```
