@@ -225,6 +225,27 @@ A student eligibility and placement preparation management platform designed to 
 
 ---
 
+---
+
+<div align="center">
+
+## 🏆 Open Source Contributions
+
+<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Asanthosh-jeeva">
+<img src="https://img.shields.io/badge/ACCEPTED_OPEN_SOURCE_PRS-View_on_GitHub-2EA44F?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Asanthosh-jeeva">
+<img src="https://img.shields.io/badge/MERGED_PULL_REQUESTS-View_on_GitHub-EF7B32?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+🌱 Learning, collaborating, and contributing to the open-source community.
+
+</div>
+
+
 <div align="center">
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=07+%2F+LET'S+CONNECT;Thanks+for+visiting+my+profile!;Let's+learn+and+build+together!" />
