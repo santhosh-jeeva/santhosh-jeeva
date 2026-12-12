@@ -231,14 +231,6 @@ A student eligibility and placement preparation management platform designed to 
 </a>
 <br/><br/>
 
-<a href="YOUR_CODEFORCES_URL">
-  <img src="https://img.shields.io/badge/CODEFORCES-555555?style=for-the-badge&logo=codeforces&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ADD_USERNAME-0088CC?style=for-the-badge"/>
-</a>
-
-
-
-
 ---
 
 <div align="center">
@@ -260,6 +252,7 @@ A student eligibility and placement preparation management platform designed to 
 </div>
 
 ---
+
 <div align="center">
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=07+%2F+LET'S+CONNECT;Thanks+for+visiting+my+profile!;Let's+learn+and+build+together!" />
