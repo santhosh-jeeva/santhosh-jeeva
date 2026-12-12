@@ -205,25 +205,39 @@ A student eligibility and placement preparation management platform designed to 
 
 </div>
 
-## 💡 Coding Profiles
+## 💻 Coding Profiles
 
-<div align="center">
+<a href="https://leetcode.com/u/santyjeeva">
+  <img src="https://img.shields.io/badge/LEETCODE-555555?style=for-the-badge&logo=leetcode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SANTYJEEVA-FFA116?style=for-the-badge"/>
+</a>
+<br/><br/>
 
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<a href="https://www.codechef.com/users/santy_001">
+  <img src="https://img.shields.io/badge/CODECHEF-555555?style=for-the-badge&logo=codechef&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SANTY_001-9B2929?style=for-the-badge"/>
+</a>
+<br/><br/>
+
+<a href="https://www.hackerrank.com/profile/Santhoshjeeva">
+  <img src="https://img.shields.io/badge/HACKERRANK-555555?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SANTHOSHJEEVA-65B307?style=for-the-badge"/>
+</a>
+<br/><br/>
+
+<a href="https://atcoder.jp/users/Santhosh2006">
+  <img src="https://img.shields.io/badge/ATCODER-555555?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SANTHOSH2006-000000?style=for-the-badge"/>
+</a>
+<br/><br/>
+
+<a href="YOUR_CODEFORCES_URL">
+  <img src="https://img.shields.io/badge/CODEFORCES-555555?style=for-the-badge&logo=codeforces&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ADD_USERNAME-0088CC?style=for-the-badge"/>
 </a>
 
-<a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
 
-<a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-298D35?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
 
-</div>
-
----
 
 ---
 
@@ -245,7 +259,7 @@ A student eligibility and placement preparation management platform designed to 
 
 </div>
 
-
+---
 <div align="center">
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=07+%2F+LET'S+CONNECT;Thanks+for+visiting+my+profile!;Let's+learn+and+build+together!" />
